@@ -1,4 +1,4 @@
-why this project?
+Why this project?
 
 This project is important because it helps us learn how to use existing frameworks and expand on them to serve whatever purpose we want to use them for.  
 
