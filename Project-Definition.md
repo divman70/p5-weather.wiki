@@ -13,9 +13,9 @@
 - https://itunes.apple.com/us/app/rainly/id697766074?mt=8
 
 * Pros
-It will alert user of dangerous weather conditions they might not be aware of. 
-They can see if the weather is going to very cold or hot on their drive.
+- It will alert user of dangerous weather conditions they might not be aware of. 
+- They can see if the weather is going to very cold or hot on their drive.
 
 * Cons
-They will be unable to find an alternative route if the weather conditions are poor.
-It will only show the weather conditions in the US and not in other countries.  
+- They will be unable to find an alternative route if the weather conditions are poor.
+- It will only show the weather conditions in the US and not in other countries.  
