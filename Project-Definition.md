@@ -1,9 +1,9 @@
-Why this project?
+**Why this project?**
 
 This project is important because it helps us learn how to use existing frameworks and expand on them to serve whatever purpose we want to use them for.  
 
 
-What is going to be different about your weather app/site?
+**What is going to be different about your weather app/site?**
 
 My weather App is going to check and return the weather conditions for anywhere in the US that someone wants to drive to.
 
