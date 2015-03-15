@@ -1,9 +1,11 @@
-* why this project?
- This project is important because it helps us learn how to use existing frameworks and expand on them to serve whatever purpose we want to use them for.  
+why this project?
+
+This project is important because it helps us learn how to use existing frameworks and expand on them to serve whatever purpose we want to use them for.  
 
 
-* What is going to be different about your weather app/site?
- My weather App is going to check and return the weather conditions for anywhere in the US that someone wants to drive to.
+What is going to be different about your weather app/site?
+
+My weather App is going to check and return the weather conditions for anywhere in the US that someone wants to drive to.
 It will alert the user when their are unsafe weather conditions for the place they are trying to drive to if their is a storm.
 
 Research
