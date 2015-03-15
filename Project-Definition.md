@@ -6,6 +6,7 @@ This project is important because it helps us learn how to use existing framewor
 What is going to be different about your weather app/site?
 
 My weather App is going to check and return the weather conditions for anywhere in the US that someone wants to drive to.
+
 It will alert the user when their are unsafe weather conditions for the place they are trying to drive to if their is a storm.
 
 Research
