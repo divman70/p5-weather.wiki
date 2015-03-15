@@ -11,16 +11,16 @@ It will alert the user when their are unsafe weather conditions for the place th
 
 My weather App will also, change its background to match the weather conditions. If its snowing the background will change to a snow covered road. 
 
-Research
+**Research**
  - https://itunes.apple.com/us/app/road-trip-weather/id490779008?mt=8 
  - https://itunes.apple.com/us/app/weatherfine/id563307251?mt=8
  - https://itunes.apple.com/us/app/hazy/id635171289?mt=8
  - https://itunes.apple.com/us/app/rainly/id697766074?mt=8
 
-Pros
+**Pros**
 - It will alert user of dangerous weather conditions they might not be aware of. 
 - They can see if the weather is going to very cold or hot on their drive.
 
-Cons
+**Cons**
 - They will be unable to find an alternative route if the weather conditions are poor.
 - It will only show the weather conditions in the US and not in other countries.  
