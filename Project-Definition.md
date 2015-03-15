@@ -9,6 +9,8 @@ My weather App is going to check and return the weather conditions for anywhere 
 
 It will alert the user when their are unsafe weather conditions for the place they are trying to drive to if their is a storm.
 
+My weather App will also, change its background to match the weather conditions. If its snowing the background will change to a snow covered road. 
+
 Research
  - https://itunes.apple.com/us/app/road-trip-weather/id490779008?mt=8 
  - https://itunes.apple.com/us/app/weatherfine/id563307251?mt=8
